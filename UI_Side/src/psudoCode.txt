@@ -1,3 +1,7 @@
-
-Step 01 Make  a button 
-
+Step 01 
+Make a Button(
+    make button print any text like faizan in console log 
+)
+Safe Data using Input Bar (
+    
+)

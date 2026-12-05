@@ -1,7 +1,5 @@
 
-
-
-
+import Button from './button';
 
 
 function App() {
@@ -9,7 +7,7 @@ function App() {
    <>
        
      
-
+   <Button></Button>
    
    </>
 

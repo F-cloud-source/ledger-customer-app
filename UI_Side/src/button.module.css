@@ -1,0 +1,13 @@
+.Btn_1{
+
+    background-color: rgb(255, 242, 0);
+    color: rgb(0, 0, 0);
+    display: flex;
+}
+
+.Btn_2{
+
+    background-color: yellow;
+    color: Black;
+    display: flex;
+}
