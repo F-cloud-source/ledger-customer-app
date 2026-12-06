@@ -9,7 +9,11 @@ import styles from './button.module.css'
 function AddData(){
    
 
-    function PrintName(){
+    function HardCodeData(){
+          
+
+
+
 
     }
 
@@ -23,7 +27,7 @@ function AddData(){
      return(
       <div>
 
-    <button className={styles.Btn_1} onClick={PrintName}>Add Data</button>
+    <button className={styles.Btn_1} onClick={HardCodeData}>Add Data</button>
     <button className={styles.Btn_2}  onClick={DeleteData}>Delete Data</button>
     <input placeholder= "Insert User Input" ></input>
    </div>
