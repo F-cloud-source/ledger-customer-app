@@ -1,0 +1,9 @@
+REST API - Rule
+
+//Populate customer_app 
+Database table bought_items
+
+//use post request api to
+ fill datbase table
+
+// 
