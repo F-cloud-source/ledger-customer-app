@@ -2,6 +2,5 @@ Step 01
 Make a Button(
     make button print any text like faizan in console log 
 )
-Safe Data using Input Bar (
-    
-)
+In HardCodeData 
+i need a piece of code that work only click button to save data from Iuput bar 
