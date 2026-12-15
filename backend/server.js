@@ -4,12 +4,12 @@
 // res and req are http parameter for request and response cycle
 
 import express from 'express';
-const db =  require('./db');
+import { query }  from './db.js';
 const app =  express();
 
-require('dotenv').config();
+import 'dotenv/config';
 
-require('dotenv').config();
+
 
 app.get('/' , (req , res) => {
 
