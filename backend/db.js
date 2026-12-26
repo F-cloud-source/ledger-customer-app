@@ -22,18 +22,7 @@ const pool = new Pool({
     
   export const query =  (text , params) => pool.query(text, params);
 
-pool.query('SELECT NOW()' , (err , res) => {
 
-     if (err)(
-
-        console.error("Database connection passed")
-     )
-
-     else{
-
-        console.log("Database is failed")
-     }
-});
 
 
 
