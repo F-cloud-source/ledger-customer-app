@@ -1,0 +1,32 @@
+Goal Achieved
+
+DB concept:-
+
+pk , fk , serial number , Inner join and left and right 
+User and how to make column and data type
+Junction connecting few table sharing same traits 
+making one to many or many to many logic as one user can buy many time 
+using 3NP model to basically divide all data in small seperate set of table and declare  there seperate data types and connect them 
+using Primary key and Foriegn Key
+to to add data delete and update exsit table data and delete specific tale data
+Making custom datbase grant privileges for custom back end 
+declaration of passwords and user and db name and Ip adress or local host port like 5432
+test  connection use psql do node is connected to back end or not  and Postsql is listening to Node/Express Port.
+Leanr if need use docs or google.
+
+backend concept:- 
+
+Making pool migrate env file all credtis protected them
+making env file for adding datbase all important passowrd and db and user name
+making server js to start server to run code for back end and DB and UI side connection
+HTTPS method for Web
+
+get , post , patch , delete , update
+
+req and res ojbect for listening https request 
+console.log for print String or message it passed or fail 
+200 okay or 400 code for whether response or resquest was succefulls or not 
+
+Next action:- 
+Popuate my Current table i built in db using Back end api and 
+Query as SQL rule  and focus on Writing Controller and Route code
