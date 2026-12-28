@@ -1,10 +1,9 @@
 
 
-import insertmodel from '../models/insertmodels.js';
+import AddDataInDB from '../models/insertmodels.js';
 
 const NewData = async (req, res) => {
 
-   console.log("1 hi");
     const { product_name, price , discription  } = req.body; 
        
      if( !product_name || !price || !discription ){
@@ -16,7 +15,7 @@ const NewData = async (req, res) => {
 
     try {
 
-        const Data = await insertmodel.AddDataInDB();
+        const Data = await AddDataInDB(product_name , price  , discription);
 
         res.status(200).json(Data);
     }

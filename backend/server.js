@@ -10,18 +10,17 @@ import 'dotenv/config';
 
 const app =  express();
 
-import NewData from './src/routes/insertRoutes.js';
+import insertRoutes from './src/routes/insertRoutes.js';
+
+import DeleteRoutes from './src/routes/deleteRoute.js';
+
 app.use(express.json());
 
-app.use('./bougt_item' , NewData);
-
-app.use((req,res , next) => {
-
-    console.log('Postman Hit:', req.method , req.originalUrl);
-    next();
-})
+app.use('/bought_item/save' , insertRoutes);
+app.use('/bought_item/delete' , DeleteRoutes);
 
 app.listen(3000);
 console.log('Server is running at port');
+
 
 
